@@ -1,0 +1,11 @@
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\bin\Debug\net8.0\ContentOps.Contracts.deps.json
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\bin\Debug\net8.0\ContentOps.Contracts.dll
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\bin\Debug\net8.0\ContentOps.Contracts.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ContentOps.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ContentOps.Contracts.AssemblyInfoInputs.cache
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ContentOps.Contracts.AssemblyInfo.cs
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ContentOps.Contracts.csproj.CoreCompileInputs.cache
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ContentOps.Contracts.dll
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\refint\ContentOps.Contracts.dll
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ContentOps.Contracts.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Contracts\obj\Debug\net8.0\ref\ContentOps.Contracts.dll

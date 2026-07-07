@@ -1,0 +1,15 @@
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.csproj.AssemblyReference.cache
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.GeneratedMSBuildEditorConfig.editorconfig
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.AssemblyInfoInputs.cache
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.AssemblyInfo.cs
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.csproj.CoreCompileInputs.cache
+F:\Console\Резюме\ContentOps\ContentOps.Notification\bin\Debug\net8.0\ContentOps.Notification.deps.json
+F:\Console\Резюме\ContentOps\ContentOps.Notification\bin\Debug\net8.0\ContentOps.Notification.dll
+F:\Console\Резюме\ContentOps\ContentOps.Notification\bin\Debug\net8.0\ContentOps.Notification.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.dll
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\refint\ContentOps.Notification.dll
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentOps.Notification.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ref\ContentOps.Notification.dll
+F:\Console\Резюме\ContentOps\ContentOps.Notification\bin\Debug\net8.0\ContentOps.Contracts.dll
+F:\Console\Резюме\ContentOps\ContentOps.Notification\bin\Debug\net8.0\ContentOps.Contracts.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Notification\obj\Debug\net8.0\ContentO.A3618218.Up2Date

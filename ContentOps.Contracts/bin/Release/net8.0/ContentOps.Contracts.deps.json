@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ContentOps.Contracts/1.0.0": {
+        "runtime": {
+          "ContentOps.Contracts.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ContentOps.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

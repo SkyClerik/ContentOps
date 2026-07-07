@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ContentOps.Approval/ContentOps.Approval.csproj" />
+  <Project Path="ContentOps.Contracts/ContentOps.Contracts.csproj" />
+  <Project Path="ContentOps.Core/ContentOps.Core.csproj" />
+  <Project Path="ContentOps.Import/ContentOps.Import.csproj" />
+  <Project Path="ContentOps.Notification/ContentOps.Notification.csproj" />
+</Solution>

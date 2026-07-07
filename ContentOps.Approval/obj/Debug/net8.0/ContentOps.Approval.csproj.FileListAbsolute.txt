@@ -1,0 +1,15 @@
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.csproj.AssemblyReference.cache
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.GeneratedMSBuildEditorConfig.editorconfig
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.AssemblyInfoInputs.cache
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.AssemblyInfo.cs
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.csproj.CoreCompileInputs.cache
+F:\Console\Резюме\ContentOps\ContentOps.Approval\bin\Debug\net8.0\ContentOps.Approval.deps.json
+F:\Console\Резюме\ContentOps\ContentOps.Approval\bin\Debug\net8.0\ContentOps.Approval.dll
+F:\Console\Резюме\ContentOps\ContentOps.Approval\bin\Debug\net8.0\ContentOps.Approval.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.dll
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\refint\ContentOps.Approval.dll
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentOps.Approval.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ref\ContentOps.Approval.dll
+F:\Console\Резюме\ContentOps\ContentOps.Approval\bin\Debug\net8.0\ContentOps.Contracts.dll
+F:\Console\Резюме\ContentOps\ContentOps.Approval\bin\Debug\net8.0\ContentOps.Contracts.pdb
+F:\Console\Резюме\ContentOps\ContentOps.Approval\obj\Debug\net8.0\ContentO.D72ABEF9.Up2Date
